@@ -13,6 +13,7 @@
     "@tweakpane/core": "^2.0.5",
     "astro": "5.8.0",
     "gsap": "^3.13.0",
+    "swiper": "^11.2.10",
     "tweakpane": "^4.0.5"
   },
   "devDependencies": {
